@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Idea | Smishing Detection</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header id="main-header">
+    <div class="container">
+      <h1><i class="fas fa-shield-alt"></i> Innovation Project Showcase</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="idea.html">Project Idea</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+              <i class="fas fa-sun"></i>
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- DYNAMIC CONTENT TOGGLE SECTION -->
+    <section class="content-toggle">
+      <div class="container">
+        <div class="toggle-container">
+          <div id="dynamic-content" class="dynamic-content">
+            <h3><i class="fas fa-exclamation-triangle"></i> The Problem</h3>
+            <p>
+              As SMS usage continues to grow globally, so do smishing attacks. These fraudulent text messages 
+              trick individuals into revealing confidential information or clicking malicious links. Many users, 
+              especially those less familiar with digital threats, struggle to identify deceptive messages, 
+              putting personal data, finances, and privacy at significant risk.
+            </p>
+            <p>
+              Current solutions often rely on blacklisting known malicious URLs, but this approach fails to 
+              detect new or evolving threats. There's a critical need for a proactive, intelligent system 
+              that can identify potential smishing attempts in real-time.
+            </p>
+          </div>
+          <button id="toggle-content-btn" class="btn btn-primary">
+            <i class="fas fa-lightbulb"></i> Show Solution
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABBED INTERFACE SECTION -->
+    <section class="tabs-section">
+      <div class="container">
+        <h2>How It Works</h2>
+        <div class="tabs-container">
+          <div class="tab-buttons">
+            <button class="tab-button active" data-tab="detection-tab">
+              <i class="fas fa-search"></i> Detection Process
+            </button>
+            <button class="tab-button" data-tab="technology-tab">
+              <i class="fas fa-microchip"></i> Technology
+            </button>
+            <button class="tab-button" data-tab="security-tab">
+              <i class="fas fa-lock"></i> Security
+            </button>
+          </div>
+          
+          <div class="tab-content">
+            <div id="detection-tab" class="tab-panel active">
+              <h3>Detection Process</h3>
+              <p>
+                Our system uses a sophisticated keyword-matching algorithm that scans incoming SMS messages
+                in real-time. When a message arrives, it's instantly analyzed against our database of known
+                smishing patterns, suspicious keywords, and malicious URL structures.
+              </p>
+              <ul>
+                <li>Real-time message scanning</li>
+                <li>Pattern recognition algorithms</li>
+                <li>Instant threat identification</li>
+                <li>User-friendly alert system</li>
+              </ul>
+            </div>
+            
+            <div id="technology-tab" class="tab-panel">
+              <h3>Technology Stack</h3>
+              <p>
+                Built with modern mobile development technologies, our solution is lightweight,
+                fast, and doesn't compromise device performance. The keyword database is regularly
+                updated to stay ahead of emerging threats.
+              </p>
+              <ul>
+                <li>Native Android development</li>
+                <li>SQLite database for fast keyword matching</li>
+                <li>Minimal battery and data usage</li>
+                <li>Regular cloud-based updates</li>
+              </ul>
+            </div>
+            
+            <div id="security-tab" class="tab-panel">
+              <h3>Privacy & Security</h3>
+              <p>
+                We prioritize user privacy. All message scanning happens locally on your device,
+                and no message content is ever transmitted to external servers. Your data stays
+                yours, always.
+              </p>
+              <ul>
+                <li>100% local processing</li>
+                <li>No message data collection</li>
+                <li>Encrypted keyword database</li>
+                <li>Open-source security audits</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">
+              <h4>How accurate is the detection system?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Our system plans to achieve over 92% accuracy in detecting smishing attempts. We continuously
+                update our keyword database based on the latest threat intelligence to maintain high
+                detection rates while minimizing false positives.
+              </p>
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              <h4>Will it drain my battery?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                No. Our lightweight algorithm is designed to use minimal system resources. The app
+                only activates when new messages arrive and completes scanning in milliseconds,
+                resulting in negligible battery impact.
+              </p>
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              <h4>Is my message data stored or shared?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Absolutely not. All message scanning happens locally on your device. We never store,
+                transmit, or share your message content. Your privacy is our top priority.
+              </p>
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              <h4>How often is the keyword database updated?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The keyword database is updated weekly with new smishing patterns and threat indicators.
+                Updates download automatically over WiFi and are typically less than 1MB in size.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h1><i class="fas fa-shield-alt"></i> Smishing Detection</h1>
+          <p>Protecting mobile users worldwide</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="idea.html">Project Idea</a></li>
+            <li><a href="team.html">Our Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p><i class="fas fa-envelope"></i> jhunren.apiag@g.msuiit.edu.ph</p>
+          <p><i class="fas fa-envelope"></i> giopatrick.cimeni@g.msuiit.edu.ph</p>
+          <p><i class="fas fa-envelope"></i> edison.dasok@g.msuiit.edu.ph</p>
+          <p><i class="fas fa-phone"></i> (09) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Smishing Detection Research Group | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript file should be loaded ONCE at the end, right before closing body tag -->
+  <script src="script.js"></script>
+</body>
+</html>
